@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css?family=Special+Elite|Courier+Prime:400,700|Alfa+Slab+One|Abril+Fatface');@font-face{font-family:fnxHead;src:url('headton.ttf');}
+@font-face{font-family:fnxTita;src:url('titania.ttf');}
+@font-face{font-family:fnxFont;src:url('fontleroy.ttf');}
+@font-face{font-family:fnxAth;src:url('athletic.ttf');}
+@font-face{font-family:fnxAth;src:url('headton.ttf');size-adjust:114%;unicode-range:U+BA,U+C9-DC,U+E9-FC}
+@font-face{font-family:fnxAth;src:url('fontleroy.ttf');size-adjust:137%;unicode-range:U+2F}
+@font-face{font-family:fnxAth;src:url('titania.ttf');size-adjust:111%;unicode-range:U+2B,U+C1,U+E1}
+@font-face{font-family:fnxCol;src:url('college.otf');}
+@font-face{font-family:fnxCol;src:url('headton.ttf');size-adjust:133%;unicode-range:U+BA,U+C9-DC,U+E9-FC}
+@font-face{font-family:fnxCol;src:url('fontleroy.ttf');size-adjust:160%;unicode-range:U+2F}
+@font-face{font-family:fnxCol;src:url('titania.ttf');size-adjust:129%;unicode-range:U+2B,U+C1,U+E1}
+@font-face{font-family:fnxCol;src:url('fontleroy.ttf');size-adjust:187%;unicode-range:U+30-39}
+@font-face{font-family:fnxHab;src:url('college.otf');}
+@font-face{font-family:fnxHab;src:url('headton.ttf');size-adjust:133%;unicode-range:U+BA,U+C9-DC,U+E9-FC}
+@font-face{font-family:fnxHab;src:url('fontleroy.ttf');size-adjust:160%;unicode-range:U+2F}
+@font-face{font-family:fnxHab;src:url('titania.ttf');size-adjust:129%;unicode-range:U+2B,U+C1,U+E1}
+@font-face{font-family:fnxHab;src:url('titania.ttf');size-adjust:97%;unicode-range:U+28-29,U+2B,U+30-39}
+.fnx{position:relative;width:100%;max-width:580px;margin:14px auto 22px;text-align:left;color:#2b2016;font:13px 'Courier Prime','Courier New',monospace;line-height:20px}
+.fnx *{box-sizing:border-box}
+.fnx br{display:none}
+.fnx p{margin:0;padding:0}
+.fnx b{font:15px 'Abril Fatface','Bodoni MT',Georgia,serif;line-height:14px;letter-spacing:.3px;color:#7a2116}
+.fnx input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.fnx-atras{position:absolute;top:-5px;left:5px;right:-4px;bottom:-9px;background:#4d3318;border:1px solid #2a1a0b;border-radius:9px 12px 8px 14px;box-shadow:0 10px 26px rgba(0,0,0,.65)}
+.fnx-atras2{position:absolute;top:4px;left:-3px;right:3px;bottom:-5px;background:linear-gradient(#d9c08d,#6d512c);border:1px solid #3d2812;border-radius:6px}
+.fnx-tapa{position:relative;padding:30px 40px 20px;background:#3b2613 radial-gradient(ellipse 470px 760px at 50% 20px,#ffedc2 0%,#f3d79f 20%,#dcb679 40%,#bd9156 57%,#8a6233 74%,#5a3c1d 89%,#3b2613 100%);border:1px solid #2c1b0c;border-radius:8px 10px 9px 5px;box-shadow:inset 0 -30px 60px rgba(18,9,2,.55),inset 0 0 26px rgba(30,16,4,.6);overflow:hidden}
+.fnx-grano{position:absolute;top:0;left:0;right:0;bottom:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns=%27http%3A%2F%2Fwww.w3.org/2000/svg%27%20width=%27240%27%20height=%27240%27%3E%3Cfilter%20id=%27n%27%20x=%270%27%20y=%270%27%20width=%27100%25%27%20height=%27100%25%27%3E%3CfeTurbulence%20type=%27fractalNoise%27%20baseFrequency=%27.02%20.035%27%20numOctaves=%275%27%20seed=%278%27%20stitchTiles=%27stitch%27/%3E%3CfeColorMatrix%20values=%270%200%200%200%20.22%200%200%200%200%20.12%200%200%200%200%20.04%200%201.5%200%200%20-.58%27/%3E%3C/filter%3E%3Crect%20width=%27240%27%20height=%27240%27%20filter=%27url%28%23n%29%27/%3E%3C/svg%3E");opacity:.42;pointer-events:none}
+.fnx-borde{position:absolute;top:13px;left:0;right:0;height:5px;border-top:1px solid #8d6838;border-bottom:1px solid rgba(255,243,214,.35);background:rgba(105,66,20,.16)}
+.fnx-z{position:relative}
+.fnx-tit{position:relative;padding:2px 0 6px;text-align:center;font:44px 'Alfa Slab One',Rockwell,Georgia,serif;line-height:58px;letter-spacing:3px;text-transform:uppercase;white-space:nowrap;color:#29211a;border-bottom:2px solid #3a2d20}
+.fnx-tit span{display:inline-block;margin:0 -60px;transform:scale(.8,1.12)}
+.fnx-gasta{position:absolute;top:0;left:0;right:0;bottom:0;background-image:url("data:image/svg+xml,%3Csvg%20xmlns=%27http%3A%2F%2Fwww.w3.org/2000/svg%27%20width=%27200%27%20height=%27120%27%3E%3Cfilter%20id=%27n%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeTurbulence%20type=%27fractalNoise%27%20baseFrequency=%27.35%27%20numOctaves=%273%27%20seed=%275%27/%3E%3CfeColorMatrix%20values=%270%200%200%200%20.92%200%200%200%200%20.84%200%200%200%200%20.66%200%209%200%200%20-5.2%27/%3E%3C/filter%3E%3Crect%20width=%27200%27%20height=%27120%27%20filter=%27url%28%23n%29%27/%3E%3C/svg%3E");pointer-events:none}
+.fnx-cab{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 0 16px}
+.fnx-datos{flex:1;min-width:0;font-family:'Special Elite','Courier New',monospace;font-size:14px}
+.fnx-ln{display:flex;align-items:flex-end;gap:6px;margin-bottom:11px}
+.fnx-ln i{flex:1;min-width:0;min-height:20px;font-style:normal;font-size:13px;color:#33405e;border-bottom:1px solid #4b3a28;padding-left:4px}
+.fnx-logo{flex:none;display:block;width:128px;height:131px;object-fit:contain;margin:0;border:0;text-align:center;font:13px 'Special Elite','Courier New',monospace;color:#4a321a}
+.fnx-sellos{position:absolute;right:26px;top:330px;text-align:center}
+.fnx-datos .fnx-ln{gap:9px;margin-bottom:17px;font:20px 'Alfa Slab One',Rockwell,Georgia,serif;line-height:27px;letter-spacing:1.5px;white-space:nowrap}
+.fnx-datos .fnx-ln i{font:17px 'Abril Fatface','Bodoni MT',Georgia,serif;line-height:25px;letter-spacing:.4px;white-space:normal;color:#2b2016}
+.fnx .fnx-ln .fnx-num{font-family:Syncopate,Verdana,sans-serif;letter-spacing:0;color:#96213a;-webkit-text-stroke:.5px #96213a}
+.fnx .fnx-datos .fnx-num{font-size:22px}
+.fnx-sello{position:relative;display:inline-block;padding:5px 8px 2px;border:2px solid #a11d1a;color:#a11d1a;font:bold 18px 'Special Elite','Courier New',monospace;line-height:24px;letter-spacing:1px;transform:rotate(-7deg)}
+.fnx-foto{position:relative;height:250px;background-color:#b99b6b;background-position:center;background-size:cover;background-repeat:no-repeat;border:7px solid #f0e2c0;outline:1px solid #7d5a2e;box-shadow:0 12px 20px rgba(20,10,2,.6)}
+.fnx-gancho{position:absolute;left:34px;top:-35px;width:40px;height:100px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%27http%3A%2F%2Fwww.w3.org/2000/svg%27%20viewBox=%270%200%2040%20100%27%3E%3Cg%20fill=%27none%27%20stroke-linecap=%27butt%27%3E%3Cpath%20d=%27M13%2040V84A9.5%209.5%200%200%200%2032%2084V17A12.5%2012.5%200%200%200%207%2017V27.6%27%20stroke=%27%232b2723%27%20stroke-width=%274.6%27/%3E%3Cpath%20d=%27M13%2040V84A9.5%209.5%200%200%200%2032%2084V17A12.5%2012.5%200%200%200%207%2017V27.6%27%20stroke=%27%239a948a%27%20stroke-width=%273.2%27/%3E%3Cpath%20d=%27M13%2040V84A9.5%209.5%200%200%200%2032%2084V17A12.5%2012.5%200%200%200%207%2017V27.6%27%20stroke=%27%23f6f1e6%27%20stroke-width=%271%27%20transform=%27translate%28-.6%20-.5%29%27/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(2px 4px 2px rgba(0,0,0,.6));pointer-events:none}
+.fnx-arch{position:relative;margin:22px 0 20px}
+.fnx-nav{display:flex;align-items:flex-end;gap:3px;height:38px;padding:0 6px}
+.fnx-nav label{flex:1;min-width:0;display:block;height:31px;margin:0;padding:9px 2px 0;text-align:center;font:13px 'Special Elite','Courier New',monospace;line-height:16px;letter-spacing:0;text-transform:uppercase;white-space:nowrap;color:#2e1c0b;background:linear-gradient(#c99d60,#a0733c);border:1px solid #5c3d1c;border-bottom:0;border-radius:9px 9px 0 0;box-shadow:inset 0 -7px 8px -5px rgba(70,40,8,.45);cursor:pointer}
+.fnx-nav label:hover{background:#d3aa6d;color:#2b2016}
+.fnx-nav label::before{content:'';display:inline-block;width:23px;height:12px;margin:0 5px 0 0;vertical-align:-2px;background:url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAAxCAMAAAASlFxYAAACqVBMVEUfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxAfFxBBgp4VAAAA4nRSTlMAIqfr8+I9LIGUdmxXDzEcLo/xkXJrXkZIZHBWND9NOkRUaH2ksqHO10HBsNuQMJmiKgMEIFie52OTXR2K+9jU7L0+KAoNM3zqlfK5hgf2bumllyfdTmDf0UcCI+jIw4DjtBXTJIu1G773urN3lnH1dAYBiKYLLzxzzFqNwn7SxUra4e0tMinPrktJajXekoJDyaitr1mrtkwrO1HGbR9mm6oXOYQT2TgJNsf6/bFT8MAS3Naf+LcZFFWgJhCDmL/Eu+Bbypx55Mv0h9VfQBFPmg7vCGKMvBYhZ3+J5XWF/jedfHTbmwAABGhJREFUWMOtV/tfFFUUPyIhokvG+7GwbGqgKxLxWNBdXKBsUVmiVAhEBUJRNiAzURQfoESgFWJGpklqZKGJQYlvrYyoNDNfFb3OX9JnZu48dnbvzgxyfplz7/2e7/c+zpk7A6DWJvigkk30fcxvkv/kgClTdYGPqyZmbdoTQQKNb3BIaFj4tIjIqNBofUxshJ8hzvjk9OAZM32eik+YZZjti4gmRJyTOFcle2CSbKZPJ3sPeCYFUtPSzYjmDIC0pIDMeeGGCTTwfIuVJbWasxbYRI3snNxnaSHPRRJn4fP2PFgkxNgX+ywJlGHz85gRx0LSTCl4QbqSwhdfIgNxKWJMGKIf7xcgRLuufukyCf3yIqar+GWpZElp2vTJIn5FWXz6SmOcY9Xq7HKomFG+vJLtNmZkvlK1JndtNQLIU6EolVCFr2PbUZ52Yb08qgYRna+6J1YW+Ll36hmK2jrWr8/3vM/+ijnLWgCA00P3axte55yNb7gx52xq2MzkePIWFfyN3JG42VLuUS4tlq3bmrZsr9kRxWYU27OTwmrd1exAxJbCcBa2Wzq2RhJk2yOhb33ThaMyjOl0Ke22t9ozpnSExe7VyfNcAtoHFsF/Wwp6x22a7wIAdjbsdyDWdSHG0asuWRJ14D3iHHx/t4jorkjzsBFO+ADRGdHdhNlwqMz2IVWgXQg5fGQSl1mLP5KMH23GFR63uo4v0R4A+Bg7qK8CIUIHVcyjWqjCY3C8KlNFrhwHgBNYTxH4hIel8zWX110C0LE1EoPasFcFP+IiJ8Bm/NSzwEkedRA+493PV2f29Z0KUkV+etYXic3YCnCmn7KEVXzZwwnX0GJl9uyQswLPvjM0AQI2Q6eqKUusSpILX+IARWBQOIOvtAp8LfIjooUiMEDQjaCVH3EqQ3BuCM4zjVSKAA8+NAYB7C1O7CfuBQr/RTK+4GTKGAREK6IVGv+ys4gJOxbzob4qLhGEGfIfgf8ylV+4kwegRCvrxiumqzuuXa+ZaPumki7wLUF/B1oP+YDA0YZIF9AT+ErNAjeEC68T++gCTQR+GMChdY++J98/VjxNF0gg4Eqx5BT3XnSHu36wj4QibqILxHBI30QAk0qBH6/KewbBi3EQW4/qbx3Gql1aM73x88nZAmBUL2CAI8O8/9PP3vjhJoH1AeSqF4jWA9z6ZUmhCXtBwfK4iN4i0FRpt7noX/GOkkAZH/IbaLsQYpnoHExQErBz8Ds45OGb2ZsN79p5t6Afk5QE7pGTYv4xQrQIENurJEDSlL2xS7XzFyvyQwsLzGL9dQp092sbSvX1zZKec4r8xwhyPlhwONgLub3n7gMS03rFSs7hofICOkh8QSsijtDn3u4adjZn3u+Nqv6DuwjDYC33/GO/jHpk25/LKtQwUewG4TlFtseEOAq6iL/+vuw8aozJ1T0CNWdD/Exnc494rxfsWGyUV/iH3ev1yJTcONoGyXabRrcjov/4LuBfeb6kjy8/GGT8/40z///p93t76IzBMgAAAABJRU5ErkJggg==') center/contain no-repeat}
+.fnx-hoja{display:none;position:relative;height:590px;overflow:auto;padding:20px 22px;background:#cdb585 linear-gradient(#f7edd3 0%,#f1e3c0 45%,#cdb585 100%);border:1px solid #8d6838;border-radius:3px;box-shadow:0 14px 24px rgba(12,6,1,.6);overflow-wrap:break-word;scrollbar-width:thin;scrollbar-color:#a37a45 #e6d5b0}
+#fnx-t1:checked ~ .fnx-nav .fnx-l1,#fnx-t2:checked ~ .fnx-nav .fnx-l2,#fnx-t3:checked ~ .fnx-nav .fnx-l3,#fnx-t4:checked ~ .fnx-nav .fnx-l4,#fnx-t5:checked ~ .fnx-nav .fnx-l5{position:relative;z-index:2;height:39px;margin-bottom:-1px;padding-top:12px;background:#f7edd3;color:#8f1a17;box-shadow:none}
+#fnx-t1:focus-visible ~ .fnx-nav .fnx-l1,#fnx-t2:focus-visible ~ .fnx-nav .fnx-l2,#fnx-t3:focus-visible ~ .fnx-nav .fnx-l3,#fnx-t4:focus-visible ~ .fnx-nav .fnx-l4,#fnx-t5:focus-visible ~ .fnx-nav .fnx-l5{text-decoration:underline}
+#fnx-t1:checked ~ .fnx-h1,#fnx-t2:checked ~ .fnx-h2,#fnx-t3:checked ~ .fnx-h3,#fnx-t4:checked ~ .fnx-h4,#fnx-t5:checked ~ .fnx-h5{display:block}
+.fnx .fnx-s{margin-top:20px}
+.fnx .fnx-q{margin-top:9px}
+.fnx .fnx-t{margin-top:9px;text-align:justify}
+.fnx-d{position:relative;margin:7px 0}
+.fnx-d label{display:flex;align-items:center;gap:10px;margin:0;padding:7px 11px 5px;font:15px 'Abril Fatface','Bodoni MT',Georgia,serif;line-height:18px;letter-spacing:.7px;color:#2b1c0c;background:#e6d2a6;border:1px solid #bd9b66;cursor:pointer}
+.fnx-d label:hover{background:#dcc38f}
+.fnx-d label::before{content:'';flex:none;width:0;height:0;margin-top:-3px;border-style:solid;border-width:5px 0 5px 8px;border-color:transparent transparent transparent #8f1a17;transition:transform .2s}
+.fnx-d input:checked ~ label::before{transform:rotate(90deg)}
+.fnx-d input:focus-visible ~ label{outline:2px solid #8f1a17}
+.fnx-x{display:none;padding:11px 13px;border:1px solid #bd9b66;border-top:0;background:#fbf5e5}
+.fnx-d input:checked ~ .fnx-x{display:block}
+.fnx-libre br{display:inline}
+.fnx-seg{position:relative;margin-top:22px;width:100%;height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 6px;border:solid #4b3a28;border-width:2px 0;color:#2b2016}
+.fnx .fnx-si{display:inline}
+.fnx-seg1{font:10.5px 'Alfa Slab One',Rockwell,serif;line-height:16px;letter-spacing:1.3px;text-align:center}
+.fnx-llave{width:13px;height:54px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%27http%3A%2F%2Fwww.w3.org/2000/svg%27%20viewBox=%270%200%2012%2050%27%3E%3Cpath%20d=%27M11%201C5%201%207%208%207%2014S6%2024%201%2025C6%2026%207%2030%207%2036S5%2049%2011%2049%27%20fill=%27none%27%20stroke=%27%232b2016%27%20stroke-width=%271.6%27/%3E%3C/svg%3E") center/contain no-repeat}
+.fnx-verde{width:49px;height:47px;background:#696b3c linear-gradient(135deg,#767745,#5b5d31);box-shadow:inset 0 0 5px rgba(35,38,10,.5)}
+.fnx-riesgo{font:26px fnxAth,'Alfa Slab One',serif;line-height:26px;letter-spacing:.8px;white-space:nowrap;padding-bottom:3px;border-bottom:5px solid #3d4524}
+.fnx-equis{font:bold 14px 'Special Elite','Courier New',monospace;line-height:16px;letter-spacing:2px;padding:4px 4px 0 6px;height:23px;border:1px solid #2b2016;outline:1px dashed #2b2016;outline-offset:2px}
+.fnx-emb{width:62px;height:56px;background:url('data:image/png;base64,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') center/contain no-repeat}
+.fnx .fnx-tit{font:46px 'Alfa Slab One',Rockwell,Georgia,serif;line-height:60px;letter-spacing:2px;text-transform:none}
+.fnx .fnx-tit span{margin:0;transform:none}
+.fnx .fnx-datos .fnx-ln{font-family:fnxAth,'Alfa Slab One',Rockwell,serif;font-size:27px;letter-spacing:1px}
+.fnx .fnx-datos .fnx-ln i{font:20px fnxCol,'Abril Fatface',serif;line-height:25px;letter-spacing:.6px}
+.fnx .fnx-datos .fnx-ln .fnx-num{font:25px fnxTita,'Abril Fatface',serif;line-height:25px;letter-spacing:1px;-webkit-text-stroke:0}
+.fnx .fnx-hoja p{font:15.5px fnxCol,'Abril Fatface',serif;line-height:21px;letter-spacing:.7px;text-transform:uppercase}
+.fnx .fnx-hoja .fnx-x p{font-family:fnxHab,'Abril Fatface',serif}
+.fnx .fnx-hoja .fnx-t{font:13px 'Courier Prime','Courier New',monospace;letter-spacing:0;text-transform:none;line-height:20px}
+.fnx .fnx-hoja .fnx-l{font:13px 'Courier Prime','Courier New',monospace;letter-spacing:0;text-transform:none;line-height:21px}
+.fnx-foto{background-image:url('faith.jpg')}
+.fnx .fnx-hoja b{font:17px fnxAth,'Abril Fatface',serif;line-height:14px;letter-spacing:.9px;text-transform:uppercase}
+@media (max-width:520px){.fnx-tapa{padding:28px 14px 18px}
+.fnx-tit{font-size:29px;line-height:42px;letter-spacing:1.5px}
+.fnx-cab{gap:8px;padding:11px 0}
+.fnx-logo{width:88px;height:90px}
+.fnx-datos .fnx-ln{display:block;margin-bottom:8px;font-size:16px;line-height:22px}
+.fnx-datos .fnx-ln i{display:block;font-size:14px;line-height:21px;padding-left:0}
+.fnx .fnx-datos .fnx-num{font-size:17px}
+.fnx-foto{height:180px}
+.fnx-gancho{left:16px;top:-28px;width:30px;height:75px}
+.fnx-nav{height:54px;padding:0;gap:1px}
+.fnx-nav label{height:47px;font-size:11px}
+.fnx-nav label::before{display:block;margin:0 auto 3px}
+#fnx-t1:checked ~ .fnx-nav .fnx-l1,#fnx-t2:checked ~ .fnx-nav .fnx-l2,#fnx-t3:checked ~ .fnx-nav .fnx-l3,#fnx-t4:checked ~ .fnx-nav .fnx-l4,#fnx-t5:checked ~ .fnx-nav .fnx-l5{height:55px}
+.fnx-hoja{padding:16px 13px}
+.fnx-seg{height:66px;padding:0}
+.fnx-seg1{font-size:9px;line-height:14px;letter-spacing:1px}
+.fnx-verde{width:36px;height:34px}
+.fnx-riesgo{font-size:20px;letter-spacing:.3px}
+.fnx-equis{font-size:11px;line-height:13px;height:19px;padding:3px 2px 0 4px;letter-spacing:1px}
+.fnx-emb{width:46px;height:42px}
+.fnx-sellos{position:relative;right:auto;top:auto;margin-top:18px;text-align:right}
+.fnx .fnx-tit{font-size:30px;line-height:44px;letter-spacing:1px}
+.fnx .fnx-datos .fnx-ln{font-size:22px}
+.fnx .fnx-datos .fnx-ln i{font-size:18px;line-height:21px}
+.fnx .fnx-datos .fnx-ln .fnx-num{font-size:20px;line-height:21px}}
